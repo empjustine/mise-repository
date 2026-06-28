@@ -1,0 +1,9 @@
+Package: mise-repository
+Version: 1.0-1
+Architecture: all
+Maintainer: Unknown <unknown@example.com>
+Description: APT repository configuration for mise
+ Installs the APT repository source entry and GPG signing key for mise,
+ a polyglot tool version manager (https://mise.jdx.dev).
+ .
+ After installing this package, run: apt-get update && apt-get install mise
